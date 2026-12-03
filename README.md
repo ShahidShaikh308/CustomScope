@@ -65,7 +65,6 @@ Back up this folder with the app closed if you need to keep the data.
 
 ## If something goes wrong
 
-- Make sure the original Hantek software is closed.
 - Check the USB connection and the path to `HTMarch.dll`.
 - Confirm that the 32-bit Python path shown in the app points to a 32-bit Python installation.
 - If acquisition reports an SDK error, note the exact message and check the Hantek device and SDK setup.
