@@ -1,0 +1,1 @@
+C:\Program Files (x86)\Python310-32\python.exe
